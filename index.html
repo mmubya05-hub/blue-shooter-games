@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>FINAL BLUE FORTNITE SHOOTER</title>
+<style>
+body { margin:0; overflow:hidden; background:black; }
+canvas { display:block; }
+</style>
+</head>
+<body>
+
+<canvas id="game"></canvas>
+
+<script>
+// ================= CANVAS =================
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
+canvas.width = innerWidth;
+canvas.height = innerHeight;
+
+// ================= WEAPONS =================
+const rarityColors = {
+  common:"#b0b0b0",
+  rare:"#3b82f6",
+  epic:"#a855f7",
+  legendary:"#f59e0b"
+};
+
+let weapons = [
+  {name:"Pistol", rarity:"common", damage:10, fireRate:6, bullets:1, speed:16},
+  {name:"SM
